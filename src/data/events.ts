@@ -13,6 +13,8 @@ export interface ClubEvent {
   body: string[];
   note?: string;
   image?: { src: string; alt: string; caption: string; link: string };
+  past?: boolean; // already happened: listed under Past Events
+  photo?: { src: string; alt: string; caption: string }; // our own photo from the day
 }
 
 const TBA = { name: "Location to be announced", address: "Minneapolis / St. Paul" };
@@ -23,6 +25,8 @@ export const events: ClubEvent[] = [
   {
     slug: "da-vinci-notebook-pages",
     title: "Da Vinci Notebook Pages",
+    past: true,
+    photo: { src: "/images/da-vinci-2026-12-05-club-photo.gif", alt: "Two club members smiling at a café table at FRGMNT Coffee, one holding up a hand-lettered SCI ART CLUB sign, with sketchbooks, a watercolor set, and coffee cups on the table", caption: "Sci Art Club at FRGMNT Coffee, Saturday, December 5th, 2026." },
     when: "Saturday, Dec 5, 2026 · 10:00 AM to 12:00 PM CST",
     place: FRGMNT,
     summary: "Fill a notebook spread the way Leonardo did: drawings, cutaways, arrows, and questions in the margins.",

@@ -1,5 +1,7 @@
 ---
 import { events } from "../data/events";
+const upcoming = events.filter((e) => !e.past);
+const past = events.filter((e) => e.past);
 
 export interface Props {
   title: string;
@@ -87,7 +89,7 @@ const socialImageURL = new URL(image, Astro.site);
               <div class="absolute right-0 top-full pt-2 w-64 hidden group-hover:block z-50">
                 <div class="rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5">
                   <div class="py-1">
-                    {events.map((e) => (
+                    {upcoming.map((e) => (
                       <a href={`/${e.slug}`} class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-blue-600 transition-colors">
                         {e.title}
                       </a>
@@ -96,6 +98,27 @@ const socialImageURL = new URL(image, Astro.site);
                 </div>
               </div>
             </div>
+            {past.length > 0 && (
+            <div class="relative group">
+              <button class="text-gray-700 hover:text-blue-600 transition-colors font-medium flex items-center space-x-1">
+                <span>Past Events</span>
+                <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div class="absolute right-0 top-full pt-2 w-64 hidden group-hover:block z-50">
+                <div class="rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5">
+                  <div class="py-1">
+                    {past.map((e) => (
+                      <a href={`/${e.slug}`} class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-blue-600 transition-colors">
+                        {e.title}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+            )}
           </nav>
 
           <!-- Mobile menu button -->
@@ -112,12 +135,22 @@ const socialImageURL = new URL(image, Astro.site);
         <div id="mobile-menu" class="hidden md:hidden pb-4">
           <p class="text-gray-700 font-medium py-2">Upcoming Events</p>
           <div class="pl-4 space-y-2">
-            {events.map((e) => (
+            {upcoming.map((e) => (
               <a href={`/${e.slug}`} class="block text-gray-700 hover:text-blue-600 transition-colors py-2">
                 {e.title}
               </a>
             ))}
           </div>
+          {past.length > 0 && (<>
+          <p class="text-gray-700 font-medium py-2">Past Events</p>
+          <div class="pl-4 space-y-2">
+            {past.map((e) => (
+              <a href={`/${e.slug}`} class="block text-gray-700 hover:text-blue-600 transition-colors py-2">
+                {e.title}
+              </a>
+            ))}
+          </div>
+          </>)}
         </div>
       </div>
     </header>

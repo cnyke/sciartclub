@@ -13,7 +13,7 @@ const { event } = Astro.props;
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div class="max-w-4xl mx-auto mt-8 mb-12">
             <h2 class="text-3xl font-bold text-gray-900 mb-4">
-                Upcoming: {event.title}
+                {event.past ? "Past" : "Upcoming"}: {event.title}
             </h2>
 
             <div class="mb-6 text-gray-700">
@@ -27,6 +27,15 @@ const { event } = Astro.props;
                     </p>
                 )}
             </div>
+
+            {event.photo && (
+                <div class="flex justify-center mt-8 mb-10">
+                    <div class="max-w-2xl w-full">
+                        <img src={event.photo.src} alt={event.photo.alt} class="w-full h-auto rounded-lg" />
+                        <p class="text-sm text-gray-500 leading-relaxed mt-2" set:html={event.photo.caption} />
+                    </div>
+                </div>
+            )}
 
             {event.image && (
                 <div class="flex justify-center mt-8 mb-10">

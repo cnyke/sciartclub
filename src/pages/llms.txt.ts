@@ -36,7 +36,7 @@ export const GET: APIRoute = () => {
   ];
 
   for (const e of events) {
-    lines.push(`### ${e.title}`, "");
+    lines.push(`### ${e.title}${e.past ? " (past event)" : ""}`, "");
     lines.push(`- When: ${e.when}`);
     if (e.place) lines.push(`- Where: ${e.place.name}, ${e.place.address}`);
     lines.push(`- Page: ${SITE}/${e.slug}/`, "");
