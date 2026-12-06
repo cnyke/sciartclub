@@ -28,15 +28,6 @@ const { event } = Astro.props;
                 )}
             </div>
 
-            {event.photo && (
-                <div class="flex justify-center mt-8 mb-10">
-                    <div class="max-w-2xl w-full">
-                        <img src={event.photo.src} alt={event.photo.alt} class="w-full h-auto rounded-lg" />
-                        <p class="text-sm text-gray-500 leading-relaxed mt-2" set:html={event.photo.caption} />
-                    </div>
-                </div>
-            )}
-
             {event.image && (
                 <div class="flex justify-center mt-8 mb-10">
                     <div class="max-w-2xl w-full">
@@ -51,6 +42,15 @@ const { event } = Astro.props;
             {event.body.map((p) => (
                 <p class="text-lg text-gray-600 leading-relaxed mb-6" set:html={p} />
             ))}
+
+            {event.photo && (
+                <div class="flex justify-center mt-8 mb-10">
+                    <div class="max-w-2xl w-full">
+                        <img src={event.photo.src} alt={event.photo.alt} class="w-full h-auto rounded-lg" />
+                        <p class="text-sm text-gray-500 leading-relaxed mt-2" set:html={event.photo.caption} />
+                    </div>
+                </div>
+            )}
         </div>
     </div>
 </Layout>
