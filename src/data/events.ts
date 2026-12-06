@@ -53,10 +53,10 @@ export const events: ClubEvent[] = [
     title: "Science Fair",
     when: "Saturday, Feb 13, 2027 · 10:00 AM to 12:00 PM CST",
     place: FUS,
-    summary: "A grown-up science fair: bring a project, set up a table, and tour each other's work.",
+    summary: "A grown-up science fair: bring a science experiment, an idea, or just yourself, and we'll develop it together.",
     body: [
-      "A science fair for grown-ups. Bring a project, made for the day or pulled from a drawer, and set it up on a table: a trifold poster, a specimen, a model, a data art piece, a question you've been chasing.",
-      "We'll walk the tables, ask questions, and hand out a few ribbons for fun.",
+      "A science fair for grown-ups. Bring a science experiment, an idea, or just yourself. During the first hour and a half, we'll develop the ideas together into something to show: a trifold poster, a specimen, a model, a data art piece, a question you've been chasing.",
+      "For the last half hour, we'll set up the tables, walk the fair, ask questions, and hand out a few ribbons for fun.",
     ],
     image: {"src": "/images/wright-1768-air-pump.jpg", "alt": "A candlelit painting of a family gathered around a scientist demonstrating a bird in a glass vacuum flask", "caption": "Joseph Wright of Derby, <em>An Experiment on a Bird in the Air Pump</em> (1768). A traveling lecturer pumps the air out of a glass globe while a family watches by candlelight: science as a show you gather around, which is all a science fair is. National Gallery, London. Public domain.", "link": "https://commons.wikimedia.org/wiki/File:An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby,_1768.jpg"}
   },
