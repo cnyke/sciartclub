@@ -58,7 +58,7 @@ export const events: ClubEvent[] = [
       "A science fair for grown-ups. Bring a science experiment, an idea, or just yourself. During the first hour and a half, we'll develop the ideas together into something to show: a trifold poster, a specimen, a model, a data art piece, a question you've been chasing.",
       "For the last half hour, we'll set up the tables, walk the fair, ask questions, and hand out a few ribbons for fun.",
     ],
-    image: {"src": "/images/wright-1768-air-pump.jpg", "alt": "A candlelit painting of a family gathered around a scientist demonstrating a bird in a glass vacuum flask", "caption": "Joseph Wright of Derby, <em>An Experiment on a Bird in the Air Pump</em> (1768). A traveling lecturer pumps the air out of a glass globe while a family watches by candlelight: science as a show you gather around, which is all a science fair is. National Gallery, London. Public domain.", "link": "https://commons.wikimedia.org/wiki/File:An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby,_1768.jpg"}
+    image: {"src": "/images/wright-1766-orrery.jpg", "alt": "A candlelit painting of children and adults gathered around a brass clockwork model of the solar system, lit from inside by a lamp standing in for the sun", "caption": "Joseph Wright of Derby, <em>A Philosopher Lecturing on the Orrery</em> (c. 1766). A lecturer shows a candlelit crowd a clockwork model of the solar system, with a lamp in place of the sun, and the children lean in closest: science as a show you gather around, which is all a science fair is. Derby Museum and Art Gallery. Public domain.", "link": "https://commons.wikimedia.org/wiki/File:Wright_of_Derby,_The_Orrery.jpg"}
   },
   {
     slug: "drawing-at-the-bell",
