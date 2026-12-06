@@ -50,7 +50,7 @@ export const events: ClubEvent[] = [
   },
   {
     slug: "science-fair",
-    title: "Science Fair",
+    title: "Science Fair (with tcplot)",
     when: "Saturday, Feb 13, 2027 · 10:00 AM to 12:00 PM CST",
     place: FUS,
     summary: "A grown-up science fair: bring a science experiment, an idea, or just yourself, and we'll develop it together.",
