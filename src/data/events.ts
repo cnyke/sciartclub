@@ -97,7 +97,7 @@ export const events: ClubEvent[] = [
       },
       {
         heading: "Ribbons",
-        text: ["Everyone gets a few stickers to give to the projects they love. The dream: by noon, every project has won a ribbon for the thing it does best. A few categories to start us off:"],
+        text: ["Everyone gets a few stickers to give to the projects they love. My dream is every project gets a prize. A few categories to start us off:"],
         items: [
           "Best in Show",
           "Most Beautiful Chart",
