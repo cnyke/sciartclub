@@ -99,7 +99,7 @@ export const events: ClubEvent[] = [
         items: [
           "Your experiment, specimen, model, or notes, if it travels.",
           "A laptop, if your project lives in data.",
-          "Nothing at all.",
+          "Or, nothing at all.",
         ],
         after: ["We'll have paper, markers, tape, and glue. We're meeting at the Unitarian Society, so leave anything that needs open flame or a fume hood at home."],
       },
