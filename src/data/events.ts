@@ -81,7 +81,7 @@ export const events: ClubEvent[] = [
         ],
       },
       {
-        heading: "Starter prompts",
+        heading: "To get you started",
         text: ["For anyone who arrives empty-handed, or who'd like a second project:"],
         items: [
           "<strong>Write down 20 questions you&#39;ve wondered about.</strong> Circle the one you can&#39;t stop thinking about, and make your page about that one.",
