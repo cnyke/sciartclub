@@ -69,7 +69,7 @@ export const events: ClubEvent[] = [
         items: [
           "<strong>Bring an experiment.</strong> Something you've already been tinkering with, and half-finished is perfect: a sourdough starter, a rain gauge, a spreadsheet of every bird at your feeder.",
           "<strong>Bring an idea.</strong> A question you'd like to chase. We'll help you shape it into something you can show by noon, even if what you show is how you'd find out.",
-          "<strong>Bring a niche passion.</strong> The rocks you can't stop picking up, the bus routes you've memorized, the moss on your north-facing wall. Make a one-page case for why the rest of us should love it too.",
+          "<strong>Bring a niche passion.</strong> The rocks you can't stop picking up, the bus routes you've memorized, the moss on your north-facing wall. Make a one-page case for why the rest of us should love it too. (Inspired by <a href='https://www.mprnews.org/episode/2026/11/12/science-fair-adults-relive-the-nostalgia' target='_blank' rel='noopener noreferrer' class='text-blue-600 hover:underline'>Dual Citizen Brewing's adult science fair</a>, on MPR's <em>Minnesota Now</em>.)",
           "<strong>Bring just yourself.</strong> Join someone else's project, or pick a starter prompt off the table.",
         ],
       },
