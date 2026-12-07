@@ -65,10 +65,11 @@ export const events: ClubEvent[] = [
         text: ["Every project ends up on a single sheet of letter paper: a chart, a drawing, a diagram, your notes, or all four. At the fair, your page sits on the table next to whatever you brought. Afterward, we'll scan each page if you'd like to be included and bind them into one Science Fair zine, with printed copies for anyone who wants one."],
       },
       {
-        heading: "Three ways to come",
+        heading: "Four ways to come",
         items: [
           "<strong>Bring an experiment.</strong> Something you've already been tinkering with, and half-finished is perfect: a sourdough starter, a rain gauge, a spreadsheet of every bird at your feeder.",
           "<strong>Bring an idea.</strong> A question you'd like to chase. We'll help you shape it into something you can show by noon, even if what you show is how you'd find out.",
+          "<strong>Bring a niche passion.</strong> The rocks you can't stop picking up, the bus routes you've memorized, the moss on your north-facing wall. Make a one-page case for why the rest of us should love it too.",
           "<strong>Bring just yourself.</strong> Join someone else's project, or pick a starter prompt off the table.",
         ],
       },
@@ -98,7 +99,7 @@ export const events: ClubEvent[] = [
         items: [
           "Your experiment, specimen, model, or notes, if it travels.",
           "A laptop, if your project lives in data.",
-          "Nothing at all, if you're coming for the third option.",
+          "Nothing at all, if you're coming with just yourself.",
         ],
         after: ["We'll have paper, markers, tape, and glue. We're meeting at the Unitarian Society, so leave anything that needs open flame or a fume hood at home."],
       },
