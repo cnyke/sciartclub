@@ -100,7 +100,7 @@ export const events: ClubEvent[] = [
           "A laptop, if your project lives in data.",
           "Nothing at all, if you're coming for the third option.",
         ],
-        after: ["We'll have paper, markers, tape, and glue. We're meeting in a church, so leave anything that needs open flame or a fume hood at home."],
+        after: ["We'll have paper, markers, tape, and glue. We're meeting at the Unitarian Society, so leave anything that needs open flame or a fume hood at home."],
       },
       {
         heading: "Ribbons",
