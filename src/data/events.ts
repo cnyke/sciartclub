@@ -107,7 +107,6 @@ export const events: ClubEvent[] = [
           "Mad Scientist Award",
           "Most Likely to Void a Warranty",
           "Best Excuse to Buy a Microscope",
-          "Most Glitter Per Square Inch",
           "Would Make a Great Tattoo",
           "Asked a Question Nobody Else Thought To",
           "Most Suspiciously Specific Hobby",
