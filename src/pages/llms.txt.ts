@@ -42,6 +42,12 @@ export const GET: APIRoute = () => {
     lines.push(`- Page: ${SITE}/${e.slug}/`, "");
     lines.push(plain(e.summary), "");
     for (const p of e.body) lines.push(plain(p), "");
+    for (const sec of e.sections ?? []) {
+      lines.push(`#### ${sec.heading}`, "");
+      for (const p of sec.text ?? []) lines.push(plain(p), "");
+      if (sec.items) lines.push(...sec.items.map((it) => `- ${plain(it)}`), "");
+      for (const p of sec.after ?? []) lines.push(plain(p), "");
+    }
     if (e.note) lines.push(plain(e.note), "");
     if (e.image) lines.push(`Image: ${plain(e.image.caption)}`, "");
   }

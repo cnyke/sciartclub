@@ -12,6 +12,7 @@ export interface ClubEvent {
   summary: string;
   body: string[];
   note?: string;
+  sections?: { heading: string; text?: string[]; items?: string[]; after?: string[] }[]; // optional structured detail below the body: intro text, a list, closing text
   image?: { src: string; alt: string; caption: string; link: string };
   past?: boolean; // already happened: listed under Past Events
   photo?: { src: string; alt: string; caption: string }; // our own photo from the day
@@ -52,11 +53,62 @@ export const events: ClubEvent[] = [
     slug: "science-fair",
     title: "Science Fair (with tcplot)",
     when: "Saturday, Feb 13, 2027 · 10:00 AM to 12:00 PM CST",
-    place: FUS,
+    place: { ...FUS, name: "First Unitarian Society, Skyline Room" },
     summary: "A grown-up science fair: bring a science experiment, an idea, or just yourself, and we'll develop it together.",
     body: [
       "A science fair for grown-ups. Bring a science experiment, an idea, or just yourself. During the first hour and a half, we'll develop the ideas together into something to show: a trifold poster, a specimen, a model, a data art piece, a question you've been chasing.",
       "For the last half hour, we'll set up the tables, walk the fair, ask questions, and hand out a few ribbons for fun.",
+    ],
+    sections: [
+      {
+        heading: "Three ways to come",
+        items: [
+          "<strong>Bring an experiment.</strong> Something you've already been tinkering with, and half-finished is perfect: a sourdough starter, a rain gauge, a spreadsheet of every bird at your feeder.",
+          "<strong>Bring an idea.</strong> A question you'd like to chase. We'll help you shape it into something you can show by noon, even if what you show is how you'd find out.",
+          "<strong>Bring just yourself.</strong> Join someone else's project, or pick a starter prompt off the table.",
+        ],
+      },
+      {
+        heading: "How the morning goes",
+        items: [
+          "<strong>10:00</strong> Coffee and introductions. One sentence each: what you brought, or what you're curious about.",
+          "<strong>10:15</strong> Work time, solo or in small groups. Sci Art Club brings the drawing and making, tcplot brings the charts and data, and everyone borrows from each other.",
+          "<strong>11:00</strong> Check-in with your table neighbors: where you are, what's stuck, one tip to swap.",
+          "<strong>11:30</strong> Set up the tables and walk the fair. Ask every presenter one question.",
+          "<strong>11:50</strong> Ribbons.",
+        ],
+      },
+      {
+        heading: "Starter prompts",
+        text: ["For anyone who arrives empty-handed, or who'd like a second project:"],
+        items: [
+          "Chart something you already count: steps, cups of coffee, how late the bus was.",
+          "Draw one thing at three scales: the leaf, the cell, the molecule.",
+          "Map a Minneapolis question: where the ice goes out first, where the lilacs bloom earliest.",
+          "Test a kitchen claim with what's in the room.",
+          "Make a field guide page for something you saw on the walk over.",
+        ],
+      },
+      {
+        heading: "What to bring",
+        items: [
+          "Your experiment, specimen, model, or notes, if it travels.",
+          "A laptop, if your project lives in data.",
+          "Nothing at all, if you're coming for the third option.",
+        ],
+        after: ["We'll have trifold boards, paper, markers, tape, and glue. We're meeting in a church, so leave anything that needs open flame or a fume hood at home."],
+      },
+      {
+        heading: "Ribbons",
+        text: ["Everyone gets a few ribbon stickers to award to the projects they love. Categories, loosely:"],
+        items: [
+          "Best in Show",
+          "Most Beautiful Chart",
+          "Best Unanswered Question",
+          "Most Likely to Become a Real Paper",
+          "Best Use of a Trifold",
+        ],
+      },
     ],
     image: {"src": "/images/wright-1766-orrery.jpg", "alt": "A candlelit painting of children and adults gathered around a brass clockwork model of the solar system, lit from inside by a lamp standing in for the sun", "caption": "Joseph Wright of Derby, <em>A Philosopher Lecturing on the Orrery</em> (c. 1766). A lecturer shows a candlelit crowd a clockwork model of the solar system, with a lamp in place of the sun, and the children lean in closest: science as a show you gather around, which is all a science fair is. Derby Museum and Art Gallery. Public domain.", "link": "https://commons.wikimedia.org/wiki/File:Wright_of_Derby,_The_Orrery.jpg"}
   },
