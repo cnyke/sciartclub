@@ -11,6 +11,7 @@ const plain = (html: string) =>
     .replace(/<\/li>/g, "; ")
     .replace(/<[^>]+>/g, "")
     .replace(/&amp;/g, "&")
+    .replace(/&#39;/g, "'")
     .replace(/&#x25B8;/g, "")
     .replace(/\s+/g, " ")
     .trim();
