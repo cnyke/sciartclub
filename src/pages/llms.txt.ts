@@ -7,6 +7,8 @@ const SITE = "https://sciart.club";
 
 const plain = (html: string) =>
   html
+    .replace(/<div[^>]*>/g, " ")
+    .replace(/<\/p>/g, ": ")
     .replace(/<ul[^>]*>/g, " ")
     .replace(/<\/li>/g, "; ")
     .replace(/<[^>]+>/g, "")
