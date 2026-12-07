@@ -51,7 +51,7 @@ export const events: ClubEvent[] = [
   },
   {
     slug: "science-fair",
-    title: "Science Fair (with tcplot)",
+    title: "Science Fair",
     when: "Saturday, Feb 13, 2027 · 10:00 AM to 12:00 PM CST",
     place: { ...FUS, name: "First Unitarian Society, Skyline Room" },
     summary: "A grown-up science fair: bring a science experiment, an idea, or just yourself, and we'll develop it together.",
