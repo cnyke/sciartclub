@@ -75,22 +75,22 @@ export const events: ClubEvent[] = [
       {
         heading: "How the morning goes",
         items: [
-          "<strong>10:00</strong> Coffee and introductions. One sentence each: what you brought, or what you're curious about.",
-          "<strong>10:15</strong> Work time, solo or in small groups. Sci Art Club brings the drawing and making, tcplot brings the charts and data, and everyone borrows from each other.",
-          "<strong>11:00</strong> Check-in with your table neighbors: where you are, what's stuck, one tip to swap.",
-          "<strong>11:30</strong> Lay your page out beside your project and walk the fair. Ask every presenter one question.",
-          "<strong>11:50</strong> Ribbons.",
+          "<strong>The first hour and a half: make.</strong> Quick introductions, then work solo or in small groups. Sci Art Club brings the drawing and making, tcplot brings the charts and data, and everyone borrows from each other.",
+          "<strong>The last half hour: the fair.</strong> Lay your page out beside your project, walk the tables, and ask every presenter one question. Ribbons at the end.",
         ],
       },
       {
         heading: "Starter prompts",
-        text: ["For anyone who arrives empty-handed, or who'd like a second project:"],
+        text: ["Borrowed from the classics of school science fairs and science-museum tabletop demos, then turned toward art. For anyone who arrives empty-handed, or who'd like a second project:"],
         items: [
-          "Chart something you already count: steps, cups of coffee, how late the bus was.",
-          "Draw one thing at three scales: the leaf, the cell, the molecule.",
-          "Map a Minneapolis question: where the ice goes out first, where the lilacs bloom earliest.",
-          "Test a kitchen claim with what's in the room.",
-          "Make a field guide page for something you saw on the walk over.",
+          "<strong>The ice cube on the counter.</strong> The kindergarten classic: set an ice cube on a plate and draw it every ten minutes until it's gone. Your page is the time-lapse.",
+          "<strong>Why we salt the roads.</strong> The salt-lowers-the-freezing-point experiment, done Minnesota style: chart or diagram what road salt actually does to ice, and how cold it has to get before it stops working.",
+          "<strong>The potato chip blot test.</strong> Press chips onto paper to see how much oil each kind holds. The grease spots are the data, and also the art.",
+          "<strong>Does color change taste?</strong> A Science Buddies favorite, usually done with dyed apple juice. Design the blind taste test, and run it on the room if you can.",
+          "<strong>Soap film colors.</strong> From the Exploratorium's tabletop demos: stretch a soap film across a cup rim, watch the colors band and drift, and paint what you see before it pops.",
+          "<strong>Grow a crystal, on paper.</strong> Rock candy and salt stalactites are classic overnight projects. Draw how a crystal builds itself, one layer at a time, from a seed.",
+          "<strong>The scientific method poster, redrawn.</strong> Question, hypothesis, method, results, conclusion: the five boxes on every trifold, turned into a five-panel comic about something you've wondered.",
+          "<strong>Pick a category you've never entered.</strong> The international high school science fair sorts projects into twenty-some categories, from Animal Sciences to Technology Enhances the Arts. Choose the one farthest from your day job and make a one-page project for it.",
         ],
       },
       {
