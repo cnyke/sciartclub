@@ -57,7 +57,7 @@ export const events: ClubEvent[] = [
     summary: "A grown-up science fair: bring a science experiment, an idea, or just yourself, and we'll develop it together.",
     body: [
       "A science fair for grown-ups. Bring a science experiment, an idea, or just yourself. During the first hour and a half, we'll develop the ideas together into something to show: a one-page poster, a specimen, a model, a data art piece, a question you've been chasing.",
-      "For the last half hour, we'll set up the tables, walk the fair, ask questions, and hand out a few ribbons for fun.",
+      "For the last half hour, we'll set up the tables, walk the fair, ask questions, and hand out a few prizes for fun.",
     ],
     sections: [
       {
@@ -77,7 +77,7 @@ export const events: ClubEvent[] = [
         heading: "How the morning goes",
         items: [
           "<strong>The first hour and a half: make.</strong> Quick introductions, then work solo or in small groups. Sci Art Club brings the drawing and making, tcplot brings the charts and data, and everyone borrows from each other.",
-          "<strong>The last half hour: the fair.</strong> Lay your page out beside your project, walk the tables, and ask every presenter one question. Ribbons at the end.",
+          "<strong>The last half hour: the fair.</strong> Lay your page out beside your project, walk the tables, and ask every presenter one question. Prizes at the end.",
         ],
       },
       {
@@ -96,7 +96,7 @@ export const events: ClubEvent[] = [
         ],
       },
       {
-        heading: "Ribbons",
+        heading: "Prizes",
         text: ["Everyone gets a few stickers to give to the projects they love. My dream is every project gets a prize. A few categories to start us off:"],
         items: [
           "Best in Show",
