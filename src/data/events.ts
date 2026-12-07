@@ -56,10 +56,14 @@ export const events: ClubEvent[] = [
     place: { ...FUS, name: "First Unitarian Society, Skyline Room" },
     summary: "A grown-up science fair: bring a science experiment, an idea, or just yourself, and we'll develop it together.",
     body: [
-      "A science fair for grown-ups. Bring a science experiment, an idea, or just yourself. During the first hour and a half, we'll develop the ideas together into something to show: a trifold poster, a specimen, a model, a data art piece, a question you've been chasing.",
+      "A science fair for grown-ups. Bring a science experiment, an idea, or just yourself. During the first hour and a half, we'll develop the ideas together into something to show: a one-page poster, a specimen, a model, a data art piece, a question you've been chasing.",
       "For the last half hour, we'll set up the tables, walk the fair, ask questions, and hand out a few ribbons for fun.",
     ],
     sections: [
+      {
+        heading: "One page each, one zine for all",
+        text: ["Every project ends up on a single sheet of letter paper: a chart, a drawing, a diagram, your notes, or all four. At the fair, your page sits on the table next to whatever you brought. Afterward, we'll scan every page and bind them into one Science Fair zine, with printed copies for anyone who wants one."],
+      },
       {
         heading: "Three ways to come",
         items: [
@@ -74,7 +78,7 @@ export const events: ClubEvent[] = [
           "<strong>10:00</strong> Coffee and introductions. One sentence each: what you brought, or what you're curious about.",
           "<strong>10:15</strong> Work time, solo or in small groups. Sci Art Club brings the drawing and making, tcplot brings the charts and data, and everyone borrows from each other.",
           "<strong>11:00</strong> Check-in with your table neighbors: where you are, what's stuck, one tip to swap.",
-          "<strong>11:30</strong> Set up the tables and walk the fair. Ask every presenter one question.",
+          "<strong>11:30</strong> Lay your page out beside your project and walk the fair. Ask every presenter one question.",
           "<strong>11:50</strong> Ribbons.",
         ],
       },
@@ -96,7 +100,7 @@ export const events: ClubEvent[] = [
           "A laptop, if your project lives in data.",
           "Nothing at all, if you're coming for the third option.",
         ],
-        after: ["We'll have trifold boards, paper, markers, tape, and glue. We're meeting in a church, so leave anything that needs open flame or a fume hood at home."],
+        after: ["We'll have paper, markers, tape, and glue. We're meeting in a church, so leave anything that needs open flame or a fume hood at home."],
       },
       {
         heading: "Ribbons",
@@ -106,7 +110,7 @@ export const events: ClubEvent[] = [
           "Most Beautiful Chart",
           "Best Unanswered Question",
           "Most Likely to Become a Real Paper",
-          "Best Use of a Trifold",
+          "Best Use of One Page",
         ],
       },
     ],
