@@ -85,7 +85,6 @@ export const events: ClubEvent[] = [
         text: ["For anyone who arrives empty-handed, or who'd like a second project:"],
         items: [
           "<strong>Write down 20 questions you&#39;ve wondered about.</strong> Circle the one you can&#39;t stop thinking about, and make your page about that one.",
-          "<strong>Ask five whys.</strong> Pick something you walk past every day and ask why it is the way it is. Then ask why about the answer, five times down.",
           "<strong>Draw the kid version.</strong> Something you believed as a child about how the world works, drawn beside how it actually works.",
           "<strong>Look for twenty minutes.</strong> Draw one small thing as closely as you can, then write down every question the drawing raised.",
           "<strong>Estimate a number you can&#39;t look up.</strong> How many branches on the tree outside, how many snowflakes on your car. Show your work.",
