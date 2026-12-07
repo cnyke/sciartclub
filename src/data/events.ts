@@ -62,7 +62,7 @@ export const events: ClubEvent[] = [
     sections: [
       {
         heading: "One page each, one zine for all",
-        text: ["Every project ends up on a single sheet of letter paper: a chart, a drawing, a diagram, your notes, or all four. At the fair, your page sits on the table next to whatever you brought. Afterward, we'll scan every page and bind them into one Science Fair zine, with printed copies for anyone who wants one."],
+        text: ["Every project ends up on a single sheet of letter paper: a chart, a drawing, a diagram, your notes, or all four. At the fair, your page sits on the table next to whatever you brought. Afterward, we'll scan each page if you'd like to be included and bind them into one Science Fair zine, with printed copies for anyone who wants one."],
       },
       {
         heading: "Three ways to come",
