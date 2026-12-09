@@ -97,13 +97,7 @@ export const events: ClubEvent[] = [
       },
       {
         heading: "An example project: Tardigrade Hunt",
-        text: ["Here's mine. The question: which Minneapolis moss holds the most tardigrades in winter, moss on bark, in a sidewalk crack, on a stone wall, or on the ground? Frozen and dried-out tardigrades curl up into &quot;tuns&quot; and wake up when they get wet, so January moss works."],
-        items: [
-          "<strong>Collect.</strong> Twelve quarter-sized plugs of moss, three from each habitat, each in a paper envelope labeled with where it came from.",
-          "<strong>Soak, squeeze, scan.</strong> Soak each plug in water overnight, squeeze it out, and scan the dish under the microscope for the same fifteen minutes every time.",
-          "<strong>Count, then return.</strong> Tally the water bears (and the rotifers, nematodes, and mites that share the dish), then pour them back onto their moss, let it dry slowly, and tuck it back where it came from.",
-        ],
-        after: ["The page: a map of the twelve sites with each dot sized by its count, a drawing from life of one tardigrade, the method as a five-panel strip, and a little bestiary of everything else in the dish. If all goes well, there will be live tardigrades under the microscope at the table."],
+        text: ["Here's mine: which Minneapolis moss holds the most tardigrades in winter? Twelve moss samples from bark, sidewalk cracks, stone walls, and ground, soaked, counted under the microscope, then returned. The page: a map of the counts and a drawing of one tardigrade from life."],
       },
       {
         heading: "Prizes",
