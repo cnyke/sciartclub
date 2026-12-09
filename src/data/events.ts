@@ -97,7 +97,7 @@ export const events: ClubEvent[] = [
       },
       {
         heading: "An example project: Tardigrade Hunt",
-        text: ["Here's mine: which Minneapolis moss holds the most tardigrades in winter? Twelve moss samples from bark, sidewalk cracks, stone walls, and ground, soaked, counted under the microscope, then returned. The page: a map of the counts and a drawing of one tardigrade from life."],
+        text: ["Here's mine: which Minneapolis moss holds the most tardigrades in winter? Twelve moss samples from bark, sidewalk cracks, stone walls, and ground, soaked, counted under the microscope, then returned. The page: a map of the counts and a drawing of one tardigrade from life (assuming I can find one)."],
       },
       {
         heading: "Prizes",
